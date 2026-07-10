@@ -8,8 +8,8 @@
 
 .button-solid {
     background-color: #1D4ED8;
-    padding: 12px 24px;
-    border-radius: 10px ;
+    padding: 10px 40px;
+    border-radius: 8px ;
     font-weight: 500;
     font-size: 14px ;
     color: white;
@@ -34,7 +34,7 @@ ul{
     color: #888888;
     list-style: none;
     display: flex;
-    gap: 10px;
+    gap: 15px;
     align-items: center;
 
 }
@@ -88,15 +88,62 @@ ul{
     cursor: pointer;
     border-radius: 8px;
     margin-top: 200px; 
-    
 }
    
-
-
-
-
 .b1-txt button:hover {
     background: #1D4ED8;
 }
+   
+      
+   .speaker {
+    display: grid;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 100px;
+    gap: 80px;
+
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+        "title title"
+        "one two"
+        "three four";
+}
+
+.s0 {
+    grid-area: title;
+    text-align: center;
+}
+
+.s1 { 
+    grid-area: one; 
+}
+.s2 { 
+    grid-area: two;
+ }
+.s3 { 
+    grid-area: three;
+ }
+.s4 {
+     grid-area: four; 
+    }
+      .blue{
+        color: #1D4ED8;
+      }
+
+.box h2{
+    margin: 10px 0;
+}
+.box p{
+     margin: 8px 0;
+}
+
     
 
+.box {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+   box-shadow: 0px 0px 0px 1px rgba(0, 0, 0, 0.17);
+border-radius: 7px;
+ margin: 8px 0;
+    padding: 0 0 16px;
